@@ -1,9 +1,8 @@
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31d3grxmpkz6vcy3cgjunl4hstca&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=true&profanity=true&hide_remaster=false&bar_color=fdde6d&bar_color_cover=false">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31d3grxmpkz6vcy3cgjunl4hstca&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=6a9095&bar_color_cover=false">
   </a>
 </p>
-
 ___
 
 <p align="center"> <img width="541" height="645%" alt="image" src="https://github.com/user-attachments/assets/5b572cdf-83b4-4ac9-b3f5-54bf6ab35f47" />
