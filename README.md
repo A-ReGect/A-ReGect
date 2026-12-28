@@ -1,25 +1,26 @@
 <p align="center">
-  <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31d3grxmpkz6vcy3cgjunl4hstca&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=6a9095&bar_color_cover=false">
+   <a href="https://github.com/kittinan/spotify-github-profile"> <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31d3grxmpkz6vcy3cgjunl4hstca&cover_image=true&theme=natemoo-re&show_offline=false&background_color=d6c071&interchange=false&profanity=false&hide_remaster=false&bar_color=6d2255&bar_color_cover=false">
   </a>
 </p>
 
 ___
 
 
-<p align="center"> <img width="541" height="645%" alt="image" src="https://github.com/user-attachments/assets/5b572cdf-83b4-4ac9-b3f5-54bf6ab35f47" />
+<p align="center"> <img width="682" height="511%" alt="image" src="https://github.com/user-attachments/assets/a292bfc7-bbad-4eb0-a754-369e1dbd345e" />
 
-<p align="center"> $$\color{#6aa7a1} ⭑𓂃 " 'ℂαυ𝗌𝖾­𝘁𝗵𝗲𝘆ㅤнανєㅤ𝗌ⱺꭑ𝖾ㅤтнσυgнтѕㅤᥕі𝗍һㅤ𝗺𝗲ㅤρα𝗒𝗂𐓣𝗀ㅤ𝗂𐓣ㅤ𝘀𝗲𝘅ㅤ" $$
+<div align="center"> <a href="https://hits.sh/github.com/A-ReGect/"><img alt="Hits" src="https://hits.sh/github.com/A-ReGect.svg?style=flat-square&label=%E2%99%A1&extraCount=290005&color=6d2255&labelColor=d6c071"/></a>
+  
+<p align="center"> $$\color{#6d2255} ♡ㅤㅤㅤㅤ᛬ㅤⓉ𝕣α𝗏𝗂𝗌ㅤㅤ ᵒʳㅤㅤ Ⓐᥣᥣ𝗒ㅤㅤ𝅄ㅤㅤㅤദ $$ <img width="2%" height="20" alt="tumblr_2c2cb1d59e92cfa156cf6017c2fc8e64_5cf01d72_75" src="https://github.com/user-attachments/assets/96297b9d-949f-4b8c-b9e9-8c47b76a98fd" />
 
 <div align="center">
   
-<a href="https://hits.sh/github.com/A-ReGect/"><img alt="Hits" src="https://hits.sh/github.com/A-ReGect.svg?style=flat-square&label=%E1%A8%93&extraCount=56930&color=7dc9ff&labelColor=c750cf"/></a>ㅤㅤㅤ <a href="https://mowty.straw.page/">ѕтяαω~</a>ㅤㅤㅤ <a href="https://hits.sh/github.com/A-ReGect/"><img alt="Hits" src="https://hits.sh/github.com/A-ReGect.svg?style=flat-square&label=%E1%A8%93&extraCount=100000&color=c750cf&labelColor=7dc9ff"/></a>
+<a href="https://hits.sh/github.com/A-ReGect/"><img alt="Hits" src="https://hits.sh/github.com/A-ReGect.svg?style=flat-square&label=%E1%A8%93&extraCount=56930&color=7dc9ff&labelColor=c750cf"/></a>ㅤㅤㅤ <a href="https://seandoh3rty.straw.page/">ѕтяαω~</a>ㅤㅤㅤ <a href="https://hits.sh/github.com/A-ReGect/"><img alt="Hits" src="https://hits.sh/github.com/A-ReGect.svg?style=flat-square&label=%E1%A8%93&extraCount=100000&color=c750cf&labelColor=7dc9ff"/></a>
 
-<p align="center"> $$\color{#dbb14f} ⧣ ₊ㅤ 𝐓α𝗄𝖾𐓣 ㅤ♡ㅤ 05/10 ㅤ$$
+<p align="center"> $$\color{#86b0d0} ⧣ ₊ㅤ 𝐓α𝗄𝖾𐓣 ㅤ♡ㅤ 05/10 ㅤ+ ㅤㅤ 6𝘵𝘦𝘦𝘯ㅤㅤ 𝘯ㅤㅤ 𝘥𝘩ㅤㅤ 𝘱𝘭𝘢𝘺𝘦𝘳 $$
 
 <p align="center">
-  <a href="https://captainworm.atabook.org/">♡ </a>
+  <a href="https://captainworm.atabook.org/">♡ Atabook </a>
   $$\color{#7a95ff}<- \ \color{#ff7aa9} ->$$
-  <a href="https://miamikin.straw.page/"> ♡</a>
+  <a href="https://rottedbehind.straw.page/">Another Straw ♡</a>
 
 $$\color{#6aa7a1} ¢συηтєяㅤ σƒㅤ нσωㅤ мαηуㅤ мιαмιㅤ мσятуѕㅤ ι'νєㅤ мα∂є ㅤσυтㅤ σяㅤ кιѕѕє∂:ㅤ 578 $$
