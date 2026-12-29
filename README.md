@@ -21,8 +21,9 @@ ___
 ㅤㅤ
    ㅤㅤ
 
-<p align="center">  <a href="https://captainworm.atabook.org/">♡ Atabook </a>
-  $$\color{#d6c071}<-ㅤ \ \color{#86b0d0}ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ->$$
+<p align="center"> 
+<a href="https://captainworm.atabook.org/">♡ Atabook </a>
+  $$\color{#d6c071}<-\ \color{#86b0d0}ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ->$$
  <a href="https://www.roblox.com/users/2912588292/profile">Rblx Acc ♡</a>
 ㅤㅤ
      ㅤㅤㅤㅤ
