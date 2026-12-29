@@ -20,10 +20,10 @@ ___
 <p align="center"> $$\color{#86b0d0} ⧣ ₊ㅤ 𝐓α𝗄𝖾𐓣 ㅤ♡ㅤ 05/10 ㅤ+ ㅤㅤ 6𝘵𝘦𝘦𝘯ㅤㅤ 𝘯ㅤㅤ 𝘥𝘩ㅤㅤ 𝘱𝘭𝘢𝘺𝘦𝘳 $$
 ㅤㅤ
    ㅤㅤ
-<p align="center">
-  <a href="https://captainworm.atabook.org/">♡ Atabook </a>
-  $$\color{#d6c071}<- \ \color{#86b0d0} ->$$
-  <a href="https://rottedbehind.straw.page/">Another Straw ♡</a>
+
+<p align="center">  <a href="https://captainworm.atabook.org/">♡ Atabook </a>
+  $$\color{#d6c071}<-ㅤ \ \color{#86b0d0}ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ->$$
+ <a href="https://www.roblox.com/users/2912588292/profile">Rblx Acc ♡</a>
 ㅤㅤ
-     ㅤㅤ
-$$\color{#f8f1ed} 𝗋ᑲᥣ𝗑 α𝗋𝗀𝗌 ㅤㅤ, 𝐏𝗌𝗂.𝐇ⱺ𝗋𝗋ⱺ𝗋ㅤㅤ 𝗋ᑲᥣ𝗑 ㅤ𝗀αꭑ𝖾𝗌ㅤㅤ 𝐀𝐍𝐃 ㅤㅤ𝐁𝐋𝐄𝐒𝐒𝐄𝐃 ㅤㅤ𝐕𝚰𝐋𝐋𝐀𝐆𝐄ㅤㅤ 𝐅𝐀𝐍𝐒 ㅤㅤ𝚰𝐍𝐓 $$
+     ㅤㅤㅤㅤ
+$$\color{#f8f1ed} 𝗋ᑲᥣ𝗑 α𝗋𝗀𝗌ㅤ, 𝐏𝗌𝗂.𝐇ⱺ𝗋𝗋ⱺ𝗋ㅤ𝗋ᑲᥣ𝗑 𝗀αꭑ𝖾𝗌ㅤ𝐀𝐍𝐃ㅤ𝐁𝐋𝐄𝐒𝐒𝐄𝐃 𝐕𝚰𝐋𝐋𝐀𝐆𝐄ㅤ𝐅𝐀𝐍𝐒 𝚰𝐍𝐓 $$
