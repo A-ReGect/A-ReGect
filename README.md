@@ -1,6 +1,7 @@
 
 <p align="center"> <img width="507" height="511%" alt="image" src="https://github.com/user-attachments/assets/4c435d51-5664-40b1-972e-f10fa0faa862" />
 
+--- 
 
 <div align="center"> <a href="https://hits.sh/github.com/A-ReGect/"><img alt="Hits" src="https://hits.sh/github.com/A-ReGect.svg?style=flat-square&label=%E2%99%A1&extraCount=290005&color=6d2255&labelColor=d6c071"/></a>
   
