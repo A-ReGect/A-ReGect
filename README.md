@@ -11,16 +11,19 @@ ___
 <div align="center"> <a href="https://hits.sh/github.com/A-ReGect/"><img alt="Hits" src="https://hits.sh/github.com/A-ReGect.svg?style=flat-square&label=%E2%99%A1&extraCount=290005&color=6d2255&labelColor=d6c071"/></a>
   
 <p align="center"> $$\color{#6d2255} ♡ㅤㅤㅤㅤ᛬ㅤⓉ𝕣α𝗏𝗂𝗌ㅤㅤ ᵒʳㅤㅤ Ⓐᥣᥣ𝗒ㅤㅤ𝅄ㅤㅤㅤദ $$ <img width="2%" height="20" alt="tumblr_2c2cb1d59e92cfa156cf6017c2fc8e64_5cf01d72_75" src="https://github.com/user-attachments/assets/96297b9d-949f-4b8c-b9e9-8c47b76a98fd" />
-
+ㅤㅤ
+   ㅤㅤ
 <div align="center">
   
 <a href="https://hits.sh/github.com/A-ReGect/"><img alt="Hits" src="https://hits.sh/github.com/A-ReGect.svg?style=flat-square&label=%E1%A8%93&extraCount=56930&color=7dc9ff&labelColor=c750cf"/></a>ㅤㅤㅤ <a href="https://seandoh3rty.straw.page/">cute main straw</a>ㅤㅤㅤ <a href="https://hits.sh/github.com/A-ReGect/"><img alt="Hits" src="https://hits.sh/github.com/A-ReGect.svg?style=flat-square&label=%E1%A8%93&extraCount=100000&color=c750cf&labelColor=7dc9ff"/></a>
-
+ㅤㅤ
 <p align="center"> $$\color{#86b0d0} ⧣ ₊ㅤ 𝐓α𝗄𝖾𐓣 ㅤ♡ㅤ 05/10 ㅤ+ ㅤㅤ 6𝘵𝘦𝘦𝘯ㅤㅤ 𝘯ㅤㅤ 𝘥𝘩ㅤㅤ 𝘱𝘭𝘢𝘺𝘦𝘳 $$
-
+ㅤㅤ
+   ㅤㅤ
 <p align="center">
   <a href="https://captainworm.atabook.org/">♡ Atabook </a>
   $$\color{#d6c071}<- \ \color{#86b0d0} ->$$
   <a href="https://rottedbehind.straw.page/">Another Straw ♡</a>
-
+ㅤㅤ
+     ㅤㅤ
 $$\color{#f8f1ed} 𝗋ᑲᥣ𝗑 α𝗋𝗀𝗌 ㅤㅤ, 𝐏𝗌𝗂.𝐇ⱺ𝗋𝗋ⱺ𝗋ㅤㅤ 𝗋ᑲᥣ𝗑 ㅤ𝗀αꭑ𝖾𝗌ㅤㅤ 𝐀𝐍𝐃 ㅤㅤ𝐁𝐋𝐄𝐒𝐒𝐄𝐃 ㅤㅤ𝐕𝚰𝐋𝐋𝐀𝐆𝐄ㅤㅤ 𝐅𝐀𝐍𝐒 ㅤㅤ𝚰𝐍𝐓 $$
