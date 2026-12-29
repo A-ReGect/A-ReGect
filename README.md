@@ -14,7 +14,7 @@ ___
 
 <div align="center">
   
-<a href="https://hits.sh/github.com/A-ReGect/"><img alt="Hits" src="https://hits.sh/github.com/A-ReGect.svg?style=flat-square&label=%E1%A8%93&extraCount=56930&color=7dc9ff&labelColor=c750cf"/></a>ㅤㅤㅤ <a href="https://seandoh3rty.straw.page/">ѕтяαω~</a>ㅤㅤㅤ <a href="https://hits.sh/github.com/A-ReGect/"><img alt="Hits" src="https://hits.sh/github.com/A-ReGect.svg?style=flat-square&label=%E1%A8%93&extraCount=100000&color=c750cf&labelColor=7dc9ff"/></a>
+<a href="https://hits.sh/github.com/A-ReGect/"><img alt="Hits" src="https://hits.sh/github.com/A-ReGect.svg?style=flat-square&label=%E1%A8%93&extraCount=56930&color=7dc9ff&labelColor=c750cf"/></a>ㅤㅤㅤ <a href="https://seandoh3rty.straw.page/">cute main straw</a>ㅤㅤㅤ <a href="https://hits.sh/github.com/A-ReGect/"><img alt="Hits" src="https://hits.sh/github.com/A-ReGect.svg?style=flat-square&label=%E1%A8%93&extraCount=100000&color=c750cf&labelColor=7dc9ff"/></a>
 
 <p align="center"> $$\color{#86b0d0} ⧣ ₊ㅤ 𝐓α𝗄𝖾𐓣 ㅤ♡ㅤ 05/10 ㅤ+ ㅤㅤ 6𝘵𝘦𝘦𝘯ㅤㅤ 𝘯ㅤㅤ 𝘥𝘩ㅤㅤ 𝘱𝘭𝘢𝘺𝘦𝘳 $$
 
