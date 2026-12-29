@@ -20,7 +20,7 @@ ___
 
 <p align="center">
   <a href="https://captainworm.atabook.org/">♡ Atabook </a>
-  $$\color{#7a95ff}<- \ \color{#ff7aa9} ->$$
+  $$\color{#d6c071}<- \ \color{#86b0d0} ->$$
   <a href="https://rottedbehind.straw.page/">Another Straw ♡</a>
 
-$$\color{#6aa7a1} ¢συηтєяㅤ σƒㅤ нσωㅤ мαηуㅤ мιαмιㅤ мσятуѕㅤ ι'νєㅤ мα∂є ㅤσυтㅤ σяㅤ кιѕѕє∂:ㅤ 578 $$
+$$\color{#f8f1ed} 𝗋ᑲᥣ𝗑 α𝗋𝗀𝗌 ㅤㅤ, 𝐏𝗌𝗂.𝐇ⱺ𝗋𝗋ⱺ𝗋ㅤㅤ 𝗋ᑲᥣ𝗑 ㅤ𝗀αꭑ𝖾𝗌ㅤㅤ 𝐀𝐍𝐃 ㅤㅤ𝐁𝐋𝐄𝐒𝐒𝐄𝐃 ㅤㅤ𝐕𝚰𝐋𝐋𝐀𝐆𝐄ㅤㅤ 𝐅𝐀𝐍𝐒 ㅤㅤ𝚰𝐍𝐓 $$
